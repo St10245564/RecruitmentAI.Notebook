@@ -1,0 +1,5 @@
+{
+  "name": "Recruitment Notebook Analyzer",
+  "description": "A React-based interactive notebook for analyzing recruitment data using Gemini AI to simulate bias detection and model performance metrics.",
+  "requestFramePermissions": []
+}
